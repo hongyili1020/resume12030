@@ -1,50 +1,288 @@
+
 <!DOCTYPE html>
-<html lang="zh-Hant">
+<html lang="zh-TW">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>李竑毅 | 履歷</title>
-  <style>
-    :root {
-      --primary: #1a365d;
-      --accent: #2b6cb0;
-      --text: #2d3748;
-      --muted: #718096;
-      --bg: #f7fafc;
-      --card: #ffffff;
-      --border: #e2e8f0;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>李宏毅｜個人介紹</title>
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-    body {
-      font-family: "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      padding: 40px 20px;
-    }
+body {
+    font-family: "Microsoft JhengHei", sans-serif;
+    background: #071426;
+    color: white;
+    overflow: hidden;
+}
 
-    .container {
-      max-width: 860px;
-      margin: 0 auto;
-      background: var(--card);
-      border-radius: 12px;
-      box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
-      overflow: hidden;
-    }
+.slide {
+    display: none;
+    height: 100vh;
+    width: 100%;
+    padding: 10%;
+    justify-content: center;
+    flex-direction: column;
+    background:
+      radial-gradient(circle at 80% 20%, #164e75, transparent 40%),
+      linear-gradient(135deg, #071426, #102b49);
+}
 
-    /* Header */
-    header {
-      background: linear-gradient(135deg, var(--primary), var(--accent));
-      color: white;
-      padding: 48px 40px 40px;
-      text-align: center;
-    }
+.slide.active {
+    display: flex;
+    animation: fade 0.5s;
+}
 
-    header h1 {
-      font-size: 
+@keyframes fade {
+    from {opacity: 0; transform: translateY(15px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+h1 {
+    font-size: clamp(45px, 7vw, 85px);
+    margin-bottom: 25px;
+    color: #62d5ff;
+}
+
+h2 {
+    font-size: 45px;
+    color: #62d5ff;
+    margin-bottom: 35px;
+}
+
+p {
+    font-size: 25px;
+    line-height: 2;
+    color: #dceafa;
+}
+
+.subtitle {
+    font-size: 24px;
+    color: #a8c9e8;
+    letter-spacing: 4px;
+}
+
+.line {
+    width: 100px;
+    height: 5px;
+    background: #62d5ff;
+    margin: 25px 0;
+}
+
+ul {
+    font-size: 25px;
+    line-height: 2.2;
+    padding-left: 35px;
+    color: #dceafa;
+}
+
+.highlight {
+    color: #62d5ff;
+    font-weight: bold;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(98,213,255,0.3);
+    border-radius: 15px;
+    padding: 25px;
+    flex: 1;
+    min-width: 180px;
+}
+
+.card h3 {
+    color: #62d5ff;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.card p {
+    font-size: 18px;
+}
+
+.footer {
+    position: fixed;
+    bottom: 25px;
+    right: 35px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+button {
+    background: #1679ad;
+    border: none;
+    padding: 12px 22px;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #39b7eb;
+}
+
+#page {
+    color: #a8c9e8;
+    font-size: 16px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- 第1頁 -->
+<section class="slide active">
+    <div class="subtitle">PERSONAL INTRODUCTION</div>
+    <div class="line"></div>
+    <h1>李宏毅</h1>
+    <p>亞洲大學｜個人自我介紹</p>
+    <p style="margin-top:30px;font-size:18px;">
+        認識自己・探索未來・持續成長
+    </p>
+</section>
+
+<!-- 第2頁 -->
+<section class="slide">
+    <div class="subtitle">ABOUT ME</div>
+    <h2>關於我</h2>
+    <div class="line"></div>
+    <p>
+        大家好，我叫做 <span class="highlight">李宏毅</span>。
+        <br>
+        目前就讀於亞洲大學。
+        <br>
+        我希望透過大學生活，
+        不斷學習新知識、累積經驗，
+        並且找到自己未來的發展方向。
+    </p>
+</section>
+
+<!-- 第3頁 -->
+<section class="slide">
+    <div class="subtitle">EDUCATION</div>
+    <h2>學習歷程</h2>
+    <div class="line"></div>
+    <div class="cards">
+        <div class="card">
+            <h3>目前學校</h3>
+            <p>亞洲大學</p>
+        </div>
+        <div class="card">
+            <h3>學習目標</h3>
+            <p>培養專業能力與實務經驗</p>
+        </div>
+        <div class="card">
+            <h3>未來方向</h3>
+            <p>持續探索興趣與職涯發展</p>
+        </div>
+    </div>
+</section>
+
+<!-- 第4頁 -->
+<section class="slide">
+    <div class="subtitle">MY STRENGTHS</div>
+    <h2>個人特質</h2>
+    <div class="line"></div>
+    <ul>
+        <li>積極學習：願意接觸不同領域的知識。</li>
+        <li>勇於挑戰：面對新事物保持好奇心。</li>
+        <li>團隊合作：重視溝通與團隊之間的配合。</li>
+        <li>自我成長：從經驗中學習並持續進步。</li>
+    </ul>
+</section>
+
+<!-- 第5頁 -->
+<section class="slide">
+    <div class="subtitle">FUTURE GOALS</div>
+    <h2>未來規劃</h2>
+    <div class="line"></div>
+    <div class="cards">
+        <div class="card">
+            <h3>短期目標</h3>
+            <p>提升課業表現，培養良好的學習習慣。</p>
+        </div>
+        <div class="card">
+            <h3>中期目標</h3>
+            <p>參與活動、累積實務經驗，提升自己的能力。</p>
+        </div>
+        <div class="card">
+            <h3>長期目標</h3>
+            <p>找到適合自己的職涯方向，實現個人理想。</p>
+        </div>
+    </div>
+</section>
+
+<!-- 第6頁 -->
+<section class="slide">
+    <div class="subtitle">THANK YOU</div>
+    <div class="line"></div>
+    <h1>感謝聆聽</h1>
+    <p>報告人：李宏毅</p>
+    <p>亞洲大學</p>
+    <p style="margin-top:30px;color:#62d5ff;">
+        THANK YOU FOR YOUR ATTENTION.
+    </p>
+</section>
+
+<div class="footer">
+    <span id="page">1 / 6</span>
+    <button onclick="prevSlide()">❮ 上一頁</button>
+    <button onclick="nextSlide()">下一頁 ❯</button>
+    <button onclick="fullScreen()">全螢幕</button>
+</div>
+
+<script>
+let current = 0;
+const slides = document.querySelectorAll(".slide");
+
+function showSlide(index) {
+    slides[current].classList.remove("active");
+
+    current = (index + slides.length) % slides.length;
+
+    slides[current].classList.add("active");
+    document.getElementById("page").textContent =
+        `${current + 1} / ${slides.length}`;
+}
+
+function nextSlide() {
+    showSlide(current + 1);
+}
+
+function prevSlide() {
+    showSlide(current - 1);
+}
+
+function fullScreen() {
+    if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen();
+    } else {
+        document.exitFullscreen();
+    }
+}
+
+document.addEventListener("keydown", function(e) {
+    if (e.key === "ArrowRight" || e.key === " ") {
+        nextSlide();
+    }
+    if (e.key === "ArrowLeft") {
+        prevSlide();
+    }
+});
+</script>
+
+</body>
+</html>
